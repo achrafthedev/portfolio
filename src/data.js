@@ -366,17 +366,18 @@ export const projects = [
 export const diplomas = [
   {
     id: "master",
-    status: "preparing",
+    status: "obtained",
     title_en:
       "Master's Degree: Expert in Digital & Technological Transformation",
     title_fr: "Mastère : Expert en transformation digitale et technologique",
     school: "HETIC",
     rncp_link: "https://www.francecompetences.fr/recherche/rncp/36209/",
-    linkedin_link: "",
+    linkedin_link:
+      "https://www.linkedin.com/in/achrafchardoudi/overlay/Certifications/562102846/treasury/?profileId=ACoAADePMBkBrg7mGvajd7BhXGkLAh6oMUml7Z0",
     desc_en:
-      "Currently preparing a Master's degree equivalent (RNCP Level 7) specializing in complex systems architecture, team leadership, and digital transformation.",
+      "Obtained Master's degree equivalent (RNCP Level 7) covering innovation strategy and business models, user-centered digital innovation, iterative product lifecycle management, and technical team leadership.",
     desc_fr:
-      "En cours de préparation du mastère (Titre RNCP Niveau 7) spécialisé dans l'architecture de systèmes complexes, le leadership technique et la transformation numérique.",
+      "Diplôme obtenu (Titre RNCP Niveau 7) couvrant la stratégie d'innovation et les modèles économiques, l'innovation digitale centrée utilisateur, le pilotage itératif de solutions digitales et le management d'équipes techniques.",
   },
   {
     id: "bachelor",
